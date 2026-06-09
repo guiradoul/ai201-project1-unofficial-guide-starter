@@ -31,27 +31,28 @@ together dozens of scattered, often-outdated posts to answer a single question.
 
 All 15 sources below are saved as plain text in `documents/` (provenance header on each file).
 
-| # | Source | Description | Saved file |
-|---|--------|-------------|-----------------|
-| 1 | VisaJourney forum thread | Peer-reported OPT approval & EAD receipt timelines | documents/01_visajourney_opt_ead_timelines.txt |
-| 2 | VisaJourney forum thread | Edge case: applying for OPT EAD while AoS is pending | documents/02_visajourney_opt_ead_while_aos.txt |
-| 3 | Murthy Law Firm Q&A (Dec 2025) | Whether the Oct 2025 end of automatic EAD extensions hits 180-day STEM OPT | documents/03_murthy_q_a_oct2025_ead_rule_stem.txt |
-| 4 | Murthy Law Firm Q&A (Jan 2026) | Status of STEM OPT after automatic EAD extensions eliminated | documents/04_murthy_q_a_jan2026_auto_ead_eliminated.txt |
-| 5 | UNC Charlotte ISSO | STEM OPT FAQ (reporting, I-983, validation) | documents/05_unc_charlotte_stem_opt_faq.txt |
-| 6 | Iowa State ISSO | OPT reporting — 90-day unemployment & 10-day reporting | documents/06_iowa_state_opt_reporting.txt |
-| 7 | Boston University ISSO | Reporting OPT employer info via SEVP portal | documents/07_bu_opt_employer_reporting.txt |
-| 8 | Yale OISS | OPT reporting requirements | documents/08_yale_oiss_opt_reporting.txt |
-| 9 | Northwestern OISS | While on OPT — obligations & travel | documents/09_northwestern_while_on_opt.txt |
-| 10 | Cornell International Services | Reporting OPT employment | documents/10_cornell_report_opt_employment.txt |
-| 11 | University of Rochester ISO | F-1 OPT reporting | documents/11_rochester_f1_opt_reporting.txt |
-| 12 | UMBC OISS | SEVP Portal help (self-service updates) | documents/12_umbc_sevp_portal_help.txt |
-| 13 | UNC Charlotte ISSO | STEM OPT reporting & updates | documents/13_charlotte_stem_opt_reporting_updates.txt |
-| 14 | USCIS (official baseline) | OPT for F-1 students | documents/14_uscis_opt_for_f1.txt |
-| 15 | USCIS (official baseline) | STEM OPT extension | documents/15_uscis_stem_opt.txt |
+| # | Source | Description | URL | Saved file |
+|---|--------|-------------|-----|-----------------|
+| 1 | VisaJourney forum thread | Peer-reported OPT approval & EAD receipt timelines | https://www.visajourney.com/forums/topic/489465-recent-time-lines-for-getting-opt-approved-and-receiving-ead/ | documents/01_visajourney_opt_ead_timelines.txt |
+| 2 | VisaJourney forum thread | Edge case: applying for OPT EAD while AoS is pending | https://www.visajourney.com/forums/topic/626311-f-1visashould-i-apply-for-ead-through-opt-while-aos-is-pending/ | documents/02_visajourney_opt_ead_while_aos.txt |
+| 3 | Murthy Law Firm Q&A (Dec 2025) | Whether the Oct 2025 end of automatic EAD extensions hits 180-day STEM OPT | https://www.murthy.com/2025/12/10/does-the-09-oct-2025-dhs-rule-ending-automatic-ead-extensions-affect-the-180-day-stem-opt-automatic-extension/ | documents/03_murthy_q_a_oct2025_ead_rule_stem.txt |
+| 4 | Murthy Law Firm Q&A (Jan 2026) | Status of STEM OPT after automatic EAD extensions eliminated | https://www.murthy.com/2026/01/27/i-understand-that-the-rule-granting-automatic-ead-extensions-has-been-eliminated-for-most-categories-but-what-about-stem-opt/ | documents/04_murthy_q_a_jan2026_auto_ead_eliminated.txt |
+| 5 | UNC Charlotte ISSO | STEM OPT FAQ (reporting, I-983, validation) | https://isso.charlotte.edu/current-students/employment/f-1-opt-stem-extension/stem-opt-frequently-asked-questions-faqs/ | documents/05_unc_charlotte_stem_opt_faq.txt |
+| 6 | Iowa State ISSO | OPT reporting — 90-day unemployment & 10-day reporting | https://isso.dso.iastate.edu/students/f-1-students/optional-practical-training/opt-reporting-requirements | documents/06_iowa_state_opt_reporting.txt |
+| 7 | Boston University ISSO | Reporting OPT employer info via SEVP portal | https://www.bu.edu/isso/employment-internships/student-off-campus-work-and-training/optional/employeraddressreport/ | documents/07_bu_opt_employer_reporting.txt |
+| 8 | Yale OISS | OPT reporting requirements | https://oiss.yale.edu/employment-taxes/employment-for-international-students/f-1-students/optional-practical-training/opt-reporting-requirements | documents/08_yale_oiss_opt_reporting.txt |
+| 9 | Northwestern OISS | While on OPT — obligations & travel | https://www.northwestern.edu/international/international-students/student-employment/while-on-opt-stem-opt1/while-on-opt.html | documents/09_northwestern_while_on_opt.txt |
+| 10 | Cornell International Services | Reporting OPT employment | https://international.globallearning.cornell.edu/employment-and-taxes/report-your-opt-employment | documents/10_cornell_report_opt_employment.txt |
+| 11 | University of Rochester ISO | F-1 OPT reporting | https://www.rochester.edu/iso/current-students/working/f-1-opt/reporting/ | documents/11_rochester_f1_opt_reporting.txt |
+| 12 | UMBC OISS | SEVP Portal help (self-service updates) | https://isss.umbc.edu/international-students-f-1/after-graduation/opt-and-opt-stem-information/sevp-portal/ | documents/12_umbc_sevp_portal_help.txt |
+| 13 | UNC Charlotte ISSO | STEM OPT reporting & updates | https://isso.charlotte.edu/employment-internships/stem-opt-reporting-updates/ | documents/13_charlotte_stem_opt_reporting_updates.txt |
+| 14 | USCIS (official baseline) | OPT for F-1 students | https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-opt-for-f-1-students | documents/14_uscis_opt_for_f1.txt |
+| 15 | USCIS (official baseline) | STEM OPT extension | https://www.uscis.gov/working-in-the-united-states/students-and-exchange-visitors/optional-practical-training-extension-for-stem-students-stem-opt | documents/15_uscis_stem_opt.txt |
 
-<!-- Source URLs are stored in each file's header. Manual-collection candidates that could not be
-     auto-fetched here (Cloudflare/connection/Reddit blocks): Murthy forum threads, Trackitt
-     I-765 forum & tracker, and Reddit r/f1visa / r/h1b / r/immigration — save manually as rows 16+. -->
+<!-- The full source URL is also stored in each file's header. Manual-collection candidates that
+     could not be auto-fetched here (Cloudflare/connection/Reddit blocks): Murthy forum threads,
+     Trackitt I-765 forum & tracker, and Reddit r/f1visa / r/h1b / r/immigration — save manually
+     as rows 16+. -->
 
 ---
 
